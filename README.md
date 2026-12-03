@@ -42,6 +42,7 @@ We are an open startup working on research and education, advancing the future o
 ##### Tutorials
 - [ROS2 Intermediate Tutorials](https://docs.ros.org/en/foxy/Tutorials/Intermediate.html) - ros.org
 - [GUI Gazebo Simulation Tutorials](https://gazebosim.org/docs/harmonic/tutorials#gui-tutorials) - Gazebo
+- [Build a maintainable ROS 2 application](https://botstest.com/roadmaps/build/ros2-system-development/) - [BotsTest](https://botstest.com/)
 
 #### Advanced
 ##### Tutorials
