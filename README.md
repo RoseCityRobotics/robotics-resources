@@ -90,6 +90,7 @@ We are an open startup working on research and education, advancing the future o
 - [Robot Development](https://www.edx.org/learn/robotics/universita-degli-studi-di-napoli-federico-ii-robot-development) - Università degli Studi di Napoli Federico II
 - [Robotics Foundation II - Robot Control](https://www.edx.org/learn/robotics/universita-degli-studi-di-napoli-federico-ii-robotics-foundation-ii-robot-control) - Università degli Studi di Napoli Federico II
 - [Applied Robot Design](https://www.youtube.com/@StanfordCS235) - Stanford
+- [Arm Planning Is Not Magic](https://autonomics-labs.github.io/arm-planning-is-not-magic/) - Autonomics Labs
 
 #### Advanced
 - [Cognitive Robotics](https://ocw.mit.edu/courses/16-412j-cognitive-robotics-spring-2016/) - Massachusetts Institute of Technology
